@@ -26,35 +26,35 @@ This project analyzes sales performance using Power BI dashboards and visualizat
 ### 1. Overall Sales Dashboard
 Shows KPIs, revenue trends, and interactive slicers.
 
-![Overall Dashboard](overall_sales_dashboard.png)
+![Overall Dashboard](overall_sales_dashboard.jpg)
 
 ---
 
 ### 2. Revenue by Market
 Highlights region-wise revenue contribution.
 
-![Revenue by Market](revenue_by_market.png)
+![Revenue by Market](revenue_by_market.jpg)
 
 ---
 
 ### 3. Revenue by Customer
 Identifies top-performing customers.
 
-![Revenue by Customer](revenue_by_customer.png)
+![Revenue by Customer](revenue_by_customer.jpg)
 
 ---
 
 ### 4. Top Products by Revenue
 Displays highest revenue-generating products.
 
-![Top Products](top_products_revenue.png)
+![Top Products](top_products_revenue.jpg)
 
 ---
 
 ### 5. Revenue Trend Over Time
 Visualizes monthly and yearly sales patterns.
 
-![Revenue Trend](revenue_trend.png)
+![Revenue Trend](revenue_trend.jpg)
 
 ---
 
